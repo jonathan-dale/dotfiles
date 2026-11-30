@@ -28,6 +28,9 @@ defaults write NSGlobalDomain KeyRepeat -int 1
 # verify the current setting: defaults read -g InitialKeyRepeat
 defaults write -g InitialKeyRepeat -int 13
 
+# Disable the Emoji & Symbols shortcut in the global menu which is stupid; requires a logout or restart
+defaults write com.apple.HIToolbox AppleFnUsageType -int 0
+
 
 
 # ------------------------------------------------------ Finder settings
